@@ -1,0 +1,6 @@
+{
+  "name": "Hermes",
+  "description": "Minimalist Gemini-inspired GUI for Hermes AI, installable as a cross-platform PWA for Arch Linux and Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
